@@ -19,13 +19,7 @@ Python exposes melt_value and scrap_payout. JavaScript exposes meltValue and scr
 
 ## Live web version
 
-No install needed. The same calculation runs in the browser at SpotGoldValue:
-
-Scrap gold calculator: https://spotgoldvalue.com/scrap-gold-calculator/
-
-Gold jewelry calculator: https://spotgoldvalue.com/gold-jewelry-calculator/
-
-Gold price per gram: https://spotgoldvalue.com/how-much-is-14k-gold-worth-per-gram/
+No install needed. The same calculation runs in the browser at SpotGoldValue: https://spotgoldvalue.com
 
 ## License
 
